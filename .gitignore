@@ -1,0 +1,19 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Test caches
+.pytest_cache/
+
+# Raw render output (large); keep only the showcase PNGs
+output/*.ppm
+output/preview*
+*.nbi
+*.nbc
+
+# Environments / editor
+.venv/
+venv/
+.vscode/
+.idea/
+.claude/
